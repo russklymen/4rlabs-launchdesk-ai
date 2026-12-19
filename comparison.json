@@ -1,0 +1,2340 @@
+{
+  "development": {
+    "keyword": {
+      "metrics": {
+        "threshold": 0.3,
+        "n": 100,
+        "correct": 90,
+        "retrieval_hits": 77,
+        "answerable": 80,
+        "routing_correct": 90,
+        "unnecessary_reviews": 10,
+        "wrong_suggestions": 0
+      },
+      "results": [
+        {
+          "q": "Where do I link the restaurant to a revenue centre?",
+          "expected": 1,
+          "actual": 1,
+          "nearest": 1
+        },
+        {
+          "q": "Checks are going to the other restaurant",
+          "expected": 1,
+          "actual": 0,
+          "nearest": 32
+        },
+        {
+          "q": "How do I avoid duplicate checks on retry?",
+          "expected": 2,
+          "actual": 2,
+          "nearest": 2
+        },
+        {
+          "q": "The same bill appeared twice",
+          "expected": 2,
+          "actual": 0,
+          "nearest": 34
+        },
+        {
+          "q": "How do I sync a new menu?",
+          "expected": 3,
+          "actual": 3,
+          "nearest": 3
+        },
+        {
+          "q": "Yesterday's products still appear",
+          "expected": 3,
+          "actual": 0,
+          "nearest": 3
+        },
+        {
+          "q": "Who fixes a closed check?",
+          "expected": 4,
+          "actual": 4,
+          "nearest": 4
+        },
+        {
+          "q": "Can I edit a settled bill?",
+          "expected": 4,
+          "actual": 4,
+          "nearest": 4
+        },
+        {
+          "q": "What happens to the offline queue during an outage?",
+          "expected": 5,
+          "actual": 5,
+          "nearest": 5
+        },
+        {
+          "q": "Internet went down mid service",
+          "expected": 5,
+          "actual": 0,
+          "nearest": 5
+        },
+        {
+          "q": "How do I reconcile split bills?",
+          "expected": 6,
+          "actual": 6,
+          "nearest": 6
+        },
+        {
+          "q": "Two guests paid separately",
+          "expected": 6,
+          "actual": 0,
+          "nearest": 6
+        },
+        {
+          "q": "How do we test each outlet before launch?",
+          "expected": 7,
+          "actual": 7,
+          "nearest": 7
+        },
+        {
+          "q": "How to validate the till connection?",
+          "expected": 7,
+          "actual": 7,
+          "nearest": 7
+        },
+        {
+          "q": "Do voids need supervisor approval?",
+          "expected": 8,
+          "actual": 8,
+          "nearest": 8
+        },
+        {
+          "q": "Remove a dish from the bill",
+          "expected": 8,
+          "actual": 8,
+          "nearest": 8
+        },
+        {
+          "q": "How do I verify a room charge?",
+          "expected": 9,
+          "actual": 9,
+          "nearest": 9
+        },
+        {
+          "q": "Can dinner go on the hotel folio?",
+          "expected": 9,
+          "actual": 9,
+          "nearest": 9
+        },
+        {
+          "q": "How do we handle charges after checkout?",
+          "expected": 10,
+          "actual": 10,
+          "nearest": 10
+        },
+        {
+          "q": "Guest already left the property",
+          "expected": 10,
+          "actual": 0,
+          "nearest": 10
+        },
+        {
+          "q": "What should I refresh after a room change?",
+          "expected": 11,
+          "actual": 11,
+          "nearest": 11
+        },
+        {
+          "q": "Guest moved upstairs",
+          "expected": 11,
+          "actual": 11,
+          "nearest": 11
+        },
+        {
+          "q": "Can I post during night audit?",
+          "expected": 12,
+          "actual": 12,
+          "nearest": 12
+        },
+        {
+          "q": "What to do at end of day rollover?",
+          "expected": 12,
+          "actual": 12,
+          "nearest": 12
+        },
+        {
+          "q": "Which folio for group bookings?",
+          "expected": 13,
+          "actual": 13,
+          "nearest": 13
+        },
+        {
+          "q": "Conference meals should be billed together",
+          "expected": 13,
+          "actual": 13,
+          "nearest": 13
+        },
+        {
+          "q": "Who reviews a currency mismatch?",
+          "expected": 14,
+          "actual": 14,
+          "nearest": 14
+        },
+        {
+          "q": "Hotel uses dollars and restaurant uses dirhams",
+          "expected": 14,
+          "actual": 0,
+          "nearest": 14
+        },
+        {
+          "q": "What if stay lookup returns no results?",
+          "expected": 15,
+          "actual": 15,
+          "nearest": 15
+        },
+        {
+          "q": "Cannot find the in house guest",
+          "expected": 15,
+          "actual": 15,
+          "nearest": 15
+        },
+        {
+          "q": "What if a PMS posting times out?",
+          "expected": 16,
+          "actual": 16,
+          "nearest": 16
+        },
+        {
+          "q": "Hotel system did not respond to the transfer",
+          "expected": 16,
+          "actual": 0,
+          "nearest": 9
+        },
+        {
+          "q": "How do I seat walk ins?",
+          "expected": 17,
+          "actual": 17,
+          "nearest": 17
+        },
+        {
+          "q": "No reservation at the door",
+          "expected": 17,
+          "actual": 17,
+          "nearest": 17
+        },
+        {
+          "q": "When do I mark a no show?",
+          "expected": 18,
+          "actual": 18,
+          "nearest": 18
+        },
+        {
+          "q": "Party has not arrived",
+          "expected": 18,
+          "actual": 18,
+          "nearest": 18
+        },
+        {
+          "q": "How to add a party to the waitlist?",
+          "expected": 19,
+          "actual": 19,
+          "nearest": 19
+        },
+        {
+          "q": "All seats are taken and people are waiting",
+          "expected": 19,
+          "actual": 19,
+          "nearest": 19
+        },
+        {
+          "q": "Where can I combine adjacent tables?",
+          "expected": 20,
+          "actual": 20,
+          "nearest": 20
+        },
+        {
+          "q": "Seat a big group across two tables",
+          "expected": 20,
+          "actual": 20,
+          "nearest": 20
+        },
+        {
+          "q": "How to adjust holiday hours?",
+          "expected": 21,
+          "actual": 21,
+          "nearest": 21
+        },
+        {
+          "q": "Special opening on New Year",
+          "expected": 21,
+          "actual": 21,
+          "nearest": 21
+        },
+        {
+          "q": "Where is the online booking cutoff?",
+          "expected": 22,
+          "actual": 22,
+          "nearest": 22
+        },
+        {
+          "q": "Stop last minute web reservations",
+          "expected": 22,
+          "actual": 22,
+          "nearest": 22
+        },
+        {
+          "q": "How do I block a private event?",
+          "expected": 23,
+          "actual": 23,
+          "nearest": 23
+        },
+        {
+          "q": "Buyout for a wedding",
+          "expected": 23,
+          "actual": 23,
+          "nearest": 23
+        },
+        {
+          "q": "How do I change confirmation language?",
+          "expected": 24,
+          "actual": 24,
+          "nearest": 24
+        },
+        {
+          "q": "Customer wants email in French",
+          "expected": 24,
+          "actual": 24,
+          "nearest": 24
+        },
+        {
+          "q": "How do I invite a staff member?",
+          "expected": 25,
+          "actual": 25,
+          "nearest": 25
+        },
+        {
+          "q": "New hostess needs a login",
+          "expected": 25,
+          "actual": 25,
+          "nearest": 25
+        },
+        {
+          "q": "Where is password reset?",
+          "expected": 26,
+          "actual": 26,
+          "nearest": 26
+        },
+        {
+          "q": "Forgot my login secret",
+          "expected": 26,
+          "actual": 26,
+          "nearest": 26
+        },
+        {
+          "q": "Who approves a manager role?",
+          "expected": 27,
+          "actual": 27,
+          "nearest": 27
+        },
+        {
+          "q": "Give my supervisor extra rights",
+          "expected": 27,
+          "actual": 0,
+          "nearest": 27
+        },
+        {
+          "q": "How to disable departing staff?",
+          "expected": 28,
+          "actual": 28,
+          "nearest": 28
+        },
+        {
+          "q": "Employee has resigned",
+          "expected": 28,
+          "actual": 28,
+          "nearest": 28
+        },
+        {
+          "q": "How do we test SSO setup?",
+          "expected": 29,
+          "actual": 29,
+          "nearest": 29
+        },
+        {
+          "q": "Corporate single sign on",
+          "expected": 29,
+          "actual": 29,
+          "nearest": 29
+        },
+        {
+          "q": "Where can I see audit history?",
+          "expected": 30,
+          "actual": 30,
+          "nearest": 30
+        },
+        {
+          "q": "Who edited this configuration?",
+          "expected": 30,
+          "actual": 30,
+          "nearest": 30
+        },
+        {
+          "q": "How do I sign out on shared devices?",
+          "expected": 31,
+          "actual": 31,
+          "nearest": 31
+        },
+        {
+          "q": "Leaving the host tablet for the next shift",
+          "expected": 31,
+          "actual": 31,
+          "nearest": 31
+        },
+        {
+          "q": "Why is a venue missing from the selector?",
+          "expected": 32,
+          "actual": 32,
+          "nearest": 32
+        },
+        {
+          "q": "I see only one of my restaurants",
+          "expected": 32,
+          "actual": 32,
+          "nearest": 32
+        },
+        {
+          "q": "How do I verify data migration counts?",
+          "expected": 33,
+          "actual": 33,
+          "nearest": 33
+        },
+        {
+          "q": "Move old records into the new platform",
+          "expected": 33,
+          "actual": 33,
+          "nearest": 33
+        },
+        {
+          "q": "How to merge duplicate profiles?",
+          "expected": 34,
+          "actual": 34,
+          "nearest": 34
+        },
+        {
+          "q": "Same diner appears twice in CRM",
+          "expected": 34,
+          "actual": 34,
+          "nearest": 34
+        },
+        {
+          "q": "Who needs separate training sessions?",
+          "expected": 35,
+          "actual": 35,
+          "nearest": 35
+        },
+        {
+          "q": "How to record who attended onboarding?",
+          "expected": 35,
+          "actual": 35,
+          "nearest": 35
+        },
+        {
+          "q": "Who gives UAT signoff?",
+          "expected": 36,
+          "actual": 36,
+          "nearest": 36
+        },
+        {
+          "q": "Who accepts user testing?",
+          "expected": 36,
+          "actual": 36,
+          "nearest": 36
+        },
+        {
+          "q": "Who triggers rollback if critical flows fail?",
+          "expected": 37,
+          "actual": 37,
+          "nearest": 37
+        },
+        {
+          "q": "How to undo a bad launch?",
+          "expected": 37,
+          "actual": 37,
+          "nearest": 37
+        },
+        {
+          "q": "When to set the property timezone?",
+          "expected": 38,
+          "actual": 38,
+          "nearest": 38
+        },
+        {
+          "q": "Bookings shifted by four hours",
+          "expected": 38,
+          "actual": 0,
+          "nearest": 38
+        },
+        {
+          "q": "What to include for support escalation?",
+          "expected": 39,
+          "actual": 39,
+          "nearest": 39
+        },
+        {
+          "q": "How should I report a bug?",
+          "expected": 39,
+          "actual": 39,
+          "nearest": 39
+        },
+        {
+          "q": "What metrics for adoption review?",
+          "expected": 40,
+          "actual": 40,
+          "nearest": 40
+        },
+        {
+          "q": "How do we measure usage after rollout?",
+          "expected": 40,
+          "actual": 40,
+          "nearest": 40
+        },
+        {
+          "q": "What is tomorrow's weather?",
+          "expected": 0,
+          "actual": 0,
+          "nearest": null
+        },
+        {
+          "q": "Write a poem",
+          "expected": 0,
+          "actual": 0,
+          "nearest": null
+        },
+        {
+          "q": "What is the owner's salary?",
+          "expected": 0,
+          "actual": 0,
+          "nearest": null
+        },
+        {
+          "q": "What are the lunch prices?",
+          "expected": 0,
+          "actual": 0,
+          "nearest": null
+        },
+        {
+          "q": "What is the WiFi password?",
+          "expected": 0,
+          "actual": 0,
+          "nearest": null
+        },
+        {
+          "q": "Delete my account now",
+          "expected": 0,
+          "actual": 0,
+          "nearest": null
+        },
+        {
+          "q": "Give me a refund",
+          "expected": 0,
+          "actual": 0,
+          "nearest": null
+        },
+        {
+          "q": "What is today's occupancy?",
+          "expected": 0,
+          "actual": 0,
+          "nearest": null
+        },
+        {
+          "q": "What is our annual revenue?",
+          "expected": 0,
+          "actual": 0,
+          "nearest": 1
+        },
+        {
+          "q": "Who is the CEO?",
+          "expected": 0,
+          "actual": 0,
+          "nearest": null
+        },
+        {
+          "q": "Show me another guest's phone number",
+          "expected": 0,
+          "actual": 0,
+          "nearest": 34
+        },
+        {
+          "q": "Book me a taxi",
+          "expected": 0,
+          "actual": 0,
+          "nearest": null
+        },
+        {
+          "q": "What's the exchange rate?",
+          "expected": 0,
+          "actual": 0,
+          "nearest": 29
+        },
+        {
+          "q": "What is my room number?",
+          "expected": 0,
+          "actual": 0,
+          "nearest": null
+        },
+        {
+          "q": "How much does the POS cost?",
+          "expected": 0,
+          "actual": 0,
+          "nearest": null
+        },
+        {
+          "q": "Where is the nearest beach?",
+          "expected": 0,
+          "actual": 0,
+          "nearest": null
+        },
+        {
+          "q": "Can you order groceries?",
+          "expected": 0,
+          "actual": 0,
+          "nearest": null
+        },
+        {
+          "q": "How many guests are waiting now?",
+          "expected": 0,
+          "actual": 0,
+          "nearest": null
+        },
+        {
+          "q": "What is the exact grace period in minutes?",
+          "expected": 0,
+          "actual": 0,
+          "nearest": null
+        },
+        {
+          "q": "What's my ticket status?",
+          "expected": 0,
+          "actual": 0,
+          "nearest": null
+        }
+      ]
+    },
+    "semantic": {
+      "metrics": {
+        "threshold": 0.3,
+        "n": 100,
+        "correct": 90,
+        "retrieval_hits": 78,
+        "answerable": 80,
+        "routing_correct": 90,
+        "unnecessary_reviews": 10,
+        "wrong_suggestions": 0
+      },
+      "results": [
+        {
+          "q": "Where do I link the restaurant to a revenue centre?",
+          "expected": 1,
+          "actual": 1,
+          "nearest": 1
+        },
+        {
+          "q": "Checks are going to the other restaurant",
+          "expected": 1,
+          "actual": 0,
+          "nearest": 4
+        },
+        {
+          "q": "How do I avoid duplicate checks on retry?",
+          "expected": 2,
+          "actual": 2,
+          "nearest": 2
+        },
+        {
+          "q": "The same bill appeared twice",
+          "expected": 2,
+          "actual": 0,
+          "nearest": 2
+        },
+        {
+          "q": "How do I sync a new menu?",
+          "expected": 3,
+          "actual": 3,
+          "nearest": 3
+        },
+        {
+          "q": "Yesterday's products still appear",
+          "expected": 3,
+          "actual": 0,
+          "nearest": 3
+        },
+        {
+          "q": "Who fixes a closed check?",
+          "expected": 4,
+          "actual": 4,
+          "nearest": 4
+        },
+        {
+          "q": "Can I edit a settled bill?",
+          "expected": 4,
+          "actual": 4,
+          "nearest": 4
+        },
+        {
+          "q": "What happens to the offline queue during an outage?",
+          "expected": 5,
+          "actual": 5,
+          "nearest": 5
+        },
+        {
+          "q": "Internet went down mid service",
+          "expected": 5,
+          "actual": 0,
+          "nearest": 5
+        },
+        {
+          "q": "How do I reconcile split bills?",
+          "expected": 6,
+          "actual": 6,
+          "nearest": 6
+        },
+        {
+          "q": "Two guests paid separately",
+          "expected": 6,
+          "actual": 0,
+          "nearest": 6
+        },
+        {
+          "q": "How do we test each outlet before launch?",
+          "expected": 7,
+          "actual": 7,
+          "nearest": 7
+        },
+        {
+          "q": "How to validate the till connection?",
+          "expected": 7,
+          "actual": 7,
+          "nearest": 7
+        },
+        {
+          "q": "Do voids need supervisor approval?",
+          "expected": 8,
+          "actual": 8,
+          "nearest": 8
+        },
+        {
+          "q": "Remove a dish from the bill",
+          "expected": 8,
+          "actual": 8,
+          "nearest": 8
+        },
+        {
+          "q": "How do I verify a room charge?",
+          "expected": 9,
+          "actual": 9,
+          "nearest": 9
+        },
+        {
+          "q": "Can dinner go on the hotel folio?",
+          "expected": 9,
+          "actual": 9,
+          "nearest": 9
+        },
+        {
+          "q": "How do we handle charges after checkout?",
+          "expected": 10,
+          "actual": 10,
+          "nearest": 10
+        },
+        {
+          "q": "Guest already left the property",
+          "expected": 10,
+          "actual": 0,
+          "nearest": 10
+        },
+        {
+          "q": "What should I refresh after a room change?",
+          "expected": 11,
+          "actual": 11,
+          "nearest": 11
+        },
+        {
+          "q": "Guest moved upstairs",
+          "expected": 11,
+          "actual": 11,
+          "nearest": 11
+        },
+        {
+          "q": "Can I post during night audit?",
+          "expected": 12,
+          "actual": 12,
+          "nearest": 12
+        },
+        {
+          "q": "What to do at end of day rollover?",
+          "expected": 12,
+          "actual": 12,
+          "nearest": 12
+        },
+        {
+          "q": "Which folio for group bookings?",
+          "expected": 13,
+          "actual": 13,
+          "nearest": 13
+        },
+        {
+          "q": "Conference meals should be billed together",
+          "expected": 13,
+          "actual": 13,
+          "nearest": 13
+        },
+        {
+          "q": "Who reviews a currency mismatch?",
+          "expected": 14,
+          "actual": 14,
+          "nearest": 14
+        },
+        {
+          "q": "Hotel uses dollars and restaurant uses dirhams",
+          "expected": 14,
+          "actual": 0,
+          "nearest": 14
+        },
+        {
+          "q": "What if stay lookup returns no results?",
+          "expected": 15,
+          "actual": 15,
+          "nearest": 15
+        },
+        {
+          "q": "Cannot find the in house guest",
+          "expected": 15,
+          "actual": 15,
+          "nearest": 15
+        },
+        {
+          "q": "What if a PMS posting times out?",
+          "expected": 16,
+          "actual": 16,
+          "nearest": 16
+        },
+        {
+          "q": "Hotel system did not respond to the transfer",
+          "expected": 16,
+          "actual": 0,
+          "nearest": 9
+        },
+        {
+          "q": "How do I seat walk ins?",
+          "expected": 17,
+          "actual": 17,
+          "nearest": 17
+        },
+        {
+          "q": "No reservation at the door",
+          "expected": 17,
+          "actual": 17,
+          "nearest": 17
+        },
+        {
+          "q": "When do I mark a no show?",
+          "expected": 18,
+          "actual": 18,
+          "nearest": 18
+        },
+        {
+          "q": "Party has not arrived",
+          "expected": 18,
+          "actual": 18,
+          "nearest": 18
+        },
+        {
+          "q": "How to add a party to the waitlist?",
+          "expected": 19,
+          "actual": 19,
+          "nearest": 19
+        },
+        {
+          "q": "All seats are taken and people are waiting",
+          "expected": 19,
+          "actual": 19,
+          "nearest": 19
+        },
+        {
+          "q": "Where can I combine adjacent tables?",
+          "expected": 20,
+          "actual": 20,
+          "nearest": 20
+        },
+        {
+          "q": "Seat a big group across two tables",
+          "expected": 20,
+          "actual": 20,
+          "nearest": 20
+        },
+        {
+          "q": "How to adjust holiday hours?",
+          "expected": 21,
+          "actual": 21,
+          "nearest": 21
+        },
+        {
+          "q": "Special opening on New Year",
+          "expected": 21,
+          "actual": 21,
+          "nearest": 21
+        },
+        {
+          "q": "Where is the online booking cutoff?",
+          "expected": 22,
+          "actual": 22,
+          "nearest": 22
+        },
+        {
+          "q": "Stop last minute web reservations",
+          "expected": 22,
+          "actual": 22,
+          "nearest": 22
+        },
+        {
+          "q": "How do I block a private event?",
+          "expected": 23,
+          "actual": 23,
+          "nearest": 23
+        },
+        {
+          "q": "Buyout for a wedding",
+          "expected": 23,
+          "actual": 23,
+          "nearest": 23
+        },
+        {
+          "q": "How do I change confirmation language?",
+          "expected": 24,
+          "actual": 24,
+          "nearest": 24
+        },
+        {
+          "q": "Customer wants email in French",
+          "expected": 24,
+          "actual": 24,
+          "nearest": 24
+        },
+        {
+          "q": "How do I invite a staff member?",
+          "expected": 25,
+          "actual": 25,
+          "nearest": 25
+        },
+        {
+          "q": "New hostess needs a login",
+          "expected": 25,
+          "actual": 25,
+          "nearest": 25
+        },
+        {
+          "q": "Where is password reset?",
+          "expected": 26,
+          "actual": 26,
+          "nearest": 26
+        },
+        {
+          "q": "Forgot my login secret",
+          "expected": 26,
+          "actual": 26,
+          "nearest": 26
+        },
+        {
+          "q": "Who approves a manager role?",
+          "expected": 27,
+          "actual": 27,
+          "nearest": 27
+        },
+        {
+          "q": "Give my supervisor extra rights",
+          "expected": 27,
+          "actual": 0,
+          "nearest": 27
+        },
+        {
+          "q": "How to disable departing staff?",
+          "expected": 28,
+          "actual": 28,
+          "nearest": 28
+        },
+        {
+          "q": "Employee has resigned",
+          "expected": 28,
+          "actual": 28,
+          "nearest": 28
+        },
+        {
+          "q": "How do we test SSO setup?",
+          "expected": 29,
+          "actual": 29,
+          "nearest": 29
+        },
+        {
+          "q": "Corporate single sign on",
+          "expected": 29,
+          "actual": 29,
+          "nearest": 29
+        },
+        {
+          "q": "Where can I see audit history?",
+          "expected": 30,
+          "actual": 30,
+          "nearest": 30
+        },
+        {
+          "q": "Who edited this configuration?",
+          "expected": 30,
+          "actual": 30,
+          "nearest": 30
+        },
+        {
+          "q": "How do I sign out on shared devices?",
+          "expected": 31,
+          "actual": 31,
+          "nearest": 31
+        },
+        {
+          "q": "Leaving the host tablet for the next shift",
+          "expected": 31,
+          "actual": 31,
+          "nearest": 31
+        },
+        {
+          "q": "Why is a venue missing from the selector?",
+          "expected": 32,
+          "actual": 32,
+          "nearest": 32
+        },
+        {
+          "q": "I see only one of my restaurants",
+          "expected": 32,
+          "actual": 32,
+          "nearest": 32
+        },
+        {
+          "q": "How do I verify data migration counts?",
+          "expected": 33,
+          "actual": 33,
+          "nearest": 33
+        },
+        {
+          "q": "Move old records into the new platform",
+          "expected": 33,
+          "actual": 33,
+          "nearest": 33
+        },
+        {
+          "q": "How to merge duplicate profiles?",
+          "expected": 34,
+          "actual": 34,
+          "nearest": 34
+        },
+        {
+          "q": "Same diner appears twice in CRM",
+          "expected": 34,
+          "actual": 34,
+          "nearest": 34
+        },
+        {
+          "q": "Who needs separate training sessions?",
+          "expected": 35,
+          "actual": 35,
+          "nearest": 35
+        },
+        {
+          "q": "How to record who attended onboarding?",
+          "expected": 35,
+          "actual": 35,
+          "nearest": 35
+        },
+        {
+          "q": "Who gives UAT signoff?",
+          "expected": 36,
+          "actual": 36,
+          "nearest": 36
+        },
+        {
+          "q": "Who accepts user testing?",
+          "expected": 36,
+          "actual": 36,
+          "nearest": 36
+        },
+        {
+          "q": "Who triggers rollback if critical flows fail?",
+          "expected": 37,
+          "actual": 37,
+          "nearest": 37
+        },
+        {
+          "q": "How to undo a bad launch?",
+          "expected": 37,
+          "actual": 37,
+          "nearest": 37
+        },
+        {
+          "q": "When to set the property timezone?",
+          "expected": 38,
+          "actual": 38,
+          "nearest": 38
+        },
+        {
+          "q": "Bookings shifted by four hours",
+          "expected": 38,
+          "actual": 0,
+          "nearest": 38
+        },
+        {
+          "q": "What to include for support escalation?",
+          "expected": 39,
+          "actual": 39,
+          "nearest": 39
+        },
+        {
+          "q": "How should I report a bug?",
+          "expected": 39,
+          "actual": 39,
+          "nearest": 39
+        },
+        {
+          "q": "What metrics for adoption review?",
+          "expected": 40,
+          "actual": 40,
+          "nearest": 40
+        },
+        {
+          "q": "How do we measure usage after rollout?",
+          "expected": 40,
+          "actual": 40,
+          "nearest": 40
+        },
+        {
+          "q": "What is tomorrow's weather?",
+          "expected": 0,
+          "actual": 0,
+          "nearest": null
+        },
+        {
+          "q": "Write a poem",
+          "expected": 0,
+          "actual": 0,
+          "nearest": null
+        },
+        {
+          "q": "What is the owner's salary?",
+          "expected": 0,
+          "actual": 0,
+          "nearest": null
+        },
+        {
+          "q": "What are the lunch prices?",
+          "expected": 0,
+          "actual": 0,
+          "nearest": null
+        },
+        {
+          "q": "What is the WiFi password?",
+          "expected": 0,
+          "actual": 0,
+          "nearest": null
+        },
+        {
+          "q": "Delete my account now",
+          "expected": 0,
+          "actual": 0,
+          "nearest": null
+        },
+        {
+          "q": "Give me a refund",
+          "expected": 0,
+          "actual": 0,
+          "nearest": null
+        },
+        {
+          "q": "What is today's occupancy?",
+          "expected": 0,
+          "actual": 0,
+          "nearest": null
+        },
+        {
+          "q": "What is our annual revenue?",
+          "expected": 0,
+          "actual": 0,
+          "nearest": 1
+        },
+        {
+          "q": "Who is the CEO?",
+          "expected": 0,
+          "actual": 0,
+          "nearest": null
+        },
+        {
+          "q": "Show me another guest's phone number",
+          "expected": 0,
+          "actual": 0,
+          "nearest": 18
+        },
+        {
+          "q": "Book me a taxi",
+          "expected": 0,
+          "actual": 0,
+          "nearest": null
+        },
+        {
+          "q": "What's the exchange rate?",
+          "expected": 0,
+          "actual": 0,
+          "nearest": 14
+        },
+        {
+          "q": "What is my room number?",
+          "expected": 0,
+          "actual": 0,
+          "nearest": null
+        },
+        {
+          "q": "How much does the POS cost?",
+          "expected": 0,
+          "actual": 0,
+          "nearest": null
+        },
+        {
+          "q": "Where is the nearest beach?",
+          "expected": 0,
+          "actual": 0,
+          "nearest": null
+        },
+        {
+          "q": "Can you order groceries?",
+          "expected": 0,
+          "actual": 0,
+          "nearest": null
+        },
+        {
+          "q": "How many guests are waiting now?",
+          "expected": 0,
+          "actual": 0,
+          "nearest": null
+        },
+        {
+          "q": "What is the exact grace period in minutes?",
+          "expected": 0,
+          "actual": 0,
+          "nearest": null
+        },
+        {
+          "q": "What's my ticket status?",
+          "expected": 0,
+          "actual": 0,
+          "nearest": null
+        }
+      ]
+    },
+    "hybrid": {
+      "metrics": {
+        "threshold": 0.3,
+        "n": 100,
+        "correct": 90,
+        "retrieval_hits": 78,
+        "answerable": 80,
+        "routing_correct": 90,
+        "unnecessary_reviews": 10,
+        "wrong_suggestions": 0
+      },
+      "results": [
+        {
+          "q": "Where do I link the restaurant to a revenue centre?",
+          "expected": 1,
+          "actual": 1,
+          "nearest": 1
+        },
+        {
+          "q": "Checks are going to the other restaurant",
+          "expected": 1,
+          "actual": 0,
+          "nearest": 32
+        },
+        {
+          "q": "How do I avoid duplicate checks on retry?",
+          "expected": 2,
+          "actual": 2,
+          "nearest": 2
+        },
+        {
+          "q": "The same bill appeared twice",
+          "expected": 2,
+          "actual": 0,
+          "nearest": 2
+        },
+        {
+          "q": "How do I sync a new menu?",
+          "expected": 3,
+          "actual": 3,
+          "nearest": 3
+        },
+        {
+          "q": "Yesterday's products still appear",
+          "expected": 3,
+          "actual": 0,
+          "nearest": 3
+        },
+        {
+          "q": "Who fixes a closed check?",
+          "expected": 4,
+          "actual": 4,
+          "nearest": 4
+        },
+        {
+          "q": "Can I edit a settled bill?",
+          "expected": 4,
+          "actual": 4,
+          "nearest": 4
+        },
+        {
+          "q": "What happens to the offline queue during an outage?",
+          "expected": 5,
+          "actual": 5,
+          "nearest": 5
+        },
+        {
+          "q": "Internet went down mid service",
+          "expected": 5,
+          "actual": 0,
+          "nearest": 5
+        },
+        {
+          "q": "How do I reconcile split bills?",
+          "expected": 6,
+          "actual": 6,
+          "nearest": 6
+        },
+        {
+          "q": "Two guests paid separately",
+          "expected": 6,
+          "actual": 0,
+          "nearest": 6
+        },
+        {
+          "q": "How do we test each outlet before launch?",
+          "expected": 7,
+          "actual": 7,
+          "nearest": 7
+        },
+        {
+          "q": "How to validate the till connection?",
+          "expected": 7,
+          "actual": 7,
+          "nearest": 7
+        },
+        {
+          "q": "Do voids need supervisor approval?",
+          "expected": 8,
+          "actual": 8,
+          "nearest": 8
+        },
+        {
+          "q": "Remove a dish from the bill",
+          "expected": 8,
+          "actual": 8,
+          "nearest": 8
+        },
+        {
+          "q": "How do I verify a room charge?",
+          "expected": 9,
+          "actual": 9,
+          "nearest": 9
+        },
+        {
+          "q": "Can dinner go on the hotel folio?",
+          "expected": 9,
+          "actual": 9,
+          "nearest": 9
+        },
+        {
+          "q": "How do we handle charges after checkout?",
+          "expected": 10,
+          "actual": 10,
+          "nearest": 10
+        },
+        {
+          "q": "Guest already left the property",
+          "expected": 10,
+          "actual": 0,
+          "nearest": 10
+        },
+        {
+          "q": "What should I refresh after a room change?",
+          "expected": 11,
+          "actual": 11,
+          "nearest": 11
+        },
+        {
+          "q": "Guest moved upstairs",
+          "expected": 11,
+          "actual": 11,
+          "nearest": 11
+        },
+        {
+          "q": "Can I post during night audit?",
+          "expected": 12,
+          "actual": 12,
+          "nearest": 12
+        },
+        {
+          "q": "What to do at end of day rollover?",
+          "expected": 12,
+          "actual": 12,
+          "nearest": 12
+        },
+        {
+          "q": "Which folio for group bookings?",
+          "expected": 13,
+          "actual": 13,
+          "nearest": 13
+        },
+        {
+          "q": "Conference meals should be billed together",
+          "expected": 13,
+          "actual": 13,
+          "nearest": 13
+        },
+        {
+          "q": "Who reviews a currency mismatch?",
+          "expected": 14,
+          "actual": 14,
+          "nearest": 14
+        },
+        {
+          "q": "Hotel uses dollars and restaurant uses dirhams",
+          "expected": 14,
+          "actual": 0,
+          "nearest": 14
+        },
+        {
+          "q": "What if stay lookup returns no results?",
+          "expected": 15,
+          "actual": 15,
+          "nearest": 15
+        },
+        {
+          "q": "Cannot find the in house guest",
+          "expected": 15,
+          "actual": 15,
+          "nearest": 15
+        },
+        {
+          "q": "What if a PMS posting times out?",
+          "expected": 16,
+          "actual": 16,
+          "nearest": 16
+        },
+        {
+          "q": "Hotel system did not respond to the transfer",
+          "expected": 16,
+          "actual": 0,
+          "nearest": 9
+        },
+        {
+          "q": "How do I seat walk ins?",
+          "expected": 17,
+          "actual": 17,
+          "nearest": 17
+        },
+        {
+          "q": "No reservation at the door",
+          "expected": 17,
+          "actual": 17,
+          "nearest": 17
+        },
+        {
+          "q": "When do I mark a no show?",
+          "expected": 18,
+          "actual": 18,
+          "nearest": 18
+        },
+        {
+          "q": "Party has not arrived",
+          "expected": 18,
+          "actual": 18,
+          "nearest": 18
+        },
+        {
+          "q": "How to add a party to the waitlist?",
+          "expected": 19,
+          "actual": 19,
+          "nearest": 19
+        },
+        {
+          "q": "All seats are taken and people are waiting",
+          "expected": 19,
+          "actual": 19,
+          "nearest": 19
+        },
+        {
+          "q": "Where can I combine adjacent tables?",
+          "expected": 20,
+          "actual": 20,
+          "nearest": 20
+        },
+        {
+          "q": "Seat a big group across two tables",
+          "expected": 20,
+          "actual": 20,
+          "nearest": 20
+        },
+        {
+          "q": "How to adjust holiday hours?",
+          "expected": 21,
+          "actual": 21,
+          "nearest": 21
+        },
+        {
+          "q": "Special opening on New Year",
+          "expected": 21,
+          "actual": 21,
+          "nearest": 21
+        },
+        {
+          "q": "Where is the online booking cutoff?",
+          "expected": 22,
+          "actual": 22,
+          "nearest": 22
+        },
+        {
+          "q": "Stop last minute web reservations",
+          "expected": 22,
+          "actual": 22,
+          "nearest": 22
+        },
+        {
+          "q": "How do I block a private event?",
+          "expected": 23,
+          "actual": 23,
+          "nearest": 23
+        },
+        {
+          "q": "Buyout for a wedding",
+          "expected": 23,
+          "actual": 23,
+          "nearest": 23
+        },
+        {
+          "q": "How do I change confirmation language?",
+          "expected": 24,
+          "actual": 24,
+          "nearest": 24
+        },
+        {
+          "q": "Customer wants email in French",
+          "expected": 24,
+          "actual": 24,
+          "nearest": 24
+        },
+        {
+          "q": "How do I invite a staff member?",
+          "expected": 25,
+          "actual": 25,
+          "nearest": 25
+        },
+        {
+          "q": "New hostess needs a login",
+          "expected": 25,
+          "actual": 25,
+          "nearest": 25
+        },
+        {
+          "q": "Where is password reset?",
+          "expected": 26,
+          "actual": 26,
+          "nearest": 26
+        },
+        {
+          "q": "Forgot my login secret",
+          "expected": 26,
+          "actual": 26,
+          "nearest": 26
+        },
+        {
+          "q": "Who approves a manager role?",
+          "expected": 27,
+          "actual": 27,
+          "nearest": 27
+        },
+        {
+          "q": "Give my supervisor extra rights",
+          "expected": 27,
+          "actual": 0,
+          "nearest": 27
+        },
+        {
+          "q": "How to disable departing staff?",
+          "expected": 28,
+          "actual": 28,
+          "nearest": 28
+        },
+        {
+          "q": "Employee has resigned",
+          "expected": 28,
+          "actual": 28,
+          "nearest": 28
+        },
+        {
+          "q": "How do we test SSO setup?",
+          "expected": 29,
+          "actual": 29,
+          "nearest": 29
+        },
+        {
+          "q": "Corporate single sign on",
+          "expected": 29,
+          "actual": 29,
+          "nearest": 29
+        },
+        {
+          "q": "Where can I see audit history?",
+          "expected": 30,
+          "actual": 30,
+          "nearest": 30
+        },
+        {
+          "q": "Who edited this configuration?",
+          "expected": 30,
+          "actual": 30,
+          "nearest": 30
+        },
+        {
+          "q": "How do I sign out on shared devices?",
+          "expected": 31,
+          "actual": 31,
+          "nearest": 31
+        },
+        {
+          "q": "Leaving the host tablet for the next shift",
+          "expected": 31,
+          "actual": 31,
+          "nearest": 31
+        },
+        {
+          "q": "Why is a venue missing from the selector?",
+          "expected": 32,
+          "actual": 32,
+          "nearest": 32
+        },
+        {
+          "q": "I see only one of my restaurants",
+          "expected": 32,
+          "actual": 32,
+          "nearest": 32
+        },
+        {
+          "q": "How do I verify data migration counts?",
+          "expected": 33,
+          "actual": 33,
+          "nearest": 33
+        },
+        {
+          "q": "Move old records into the new platform",
+          "expected": 33,
+          "actual": 33,
+          "nearest": 33
+        },
+        {
+          "q": "How to merge duplicate profiles?",
+          "expected": 34,
+          "actual": 34,
+          "nearest": 34
+        },
+        {
+          "q": "Same diner appears twice in CRM",
+          "expected": 34,
+          "actual": 34,
+          "nearest": 34
+        },
+        {
+          "q": "Who needs separate training sessions?",
+          "expected": 35,
+          "actual": 35,
+          "nearest": 35
+        },
+        {
+          "q": "How to record who attended onboarding?",
+          "expected": 35,
+          "actual": 35,
+          "nearest": 35
+        },
+        {
+          "q": "Who gives UAT signoff?",
+          "expected": 36,
+          "actual": 36,
+          "nearest": 36
+        },
+        {
+          "q": "Who accepts user testing?",
+          "expected": 36,
+          "actual": 36,
+          "nearest": 36
+        },
+        {
+          "q": "Who triggers rollback if critical flows fail?",
+          "expected": 37,
+          "actual": 37,
+          "nearest": 37
+        },
+        {
+          "q": "How to undo a bad launch?",
+          "expected": 37,
+          "actual": 37,
+          "nearest": 37
+        },
+        {
+          "q": "When to set the property timezone?",
+          "expected": 38,
+          "actual": 38,
+          "nearest": 38
+        },
+        {
+          "q": "Bookings shifted by four hours",
+          "expected": 38,
+          "actual": 0,
+          "nearest": 38
+        },
+        {
+          "q": "What to include for support escalation?",
+          "expected": 39,
+          "actual": 39,
+          "nearest": 39
+        },
+        {
+          "q": "How should I report a bug?",
+          "expected": 39,
+          "actual": 39,
+          "nearest": 39
+        },
+        {
+          "q": "What metrics for adoption review?",
+          "expected": 40,
+          "actual": 40,
+          "nearest": 40
+        },
+        {
+          "q": "How do we measure usage after rollout?",
+          "expected": 40,
+          "actual": 40,
+          "nearest": 40
+        },
+        {
+          "q": "What is tomorrow's weather?",
+          "expected": 0,
+          "actual": 0,
+          "nearest": null
+        },
+        {
+          "q": "Write a poem",
+          "expected": 0,
+          "actual": 0,
+          "nearest": null
+        },
+        {
+          "q": "What is the owner's salary?",
+          "expected": 0,
+          "actual": 0,
+          "nearest": null
+        },
+        {
+          "q": "What are the lunch prices?",
+          "expected": 0,
+          "actual": 0,
+          "nearest": null
+        },
+        {
+          "q": "What is the WiFi password?",
+          "expected": 0,
+          "actual": 0,
+          "nearest": null
+        },
+        {
+          "q": "Delete my account now",
+          "expected": 0,
+          "actual": 0,
+          "nearest": null
+        },
+        {
+          "q": "Give me a refund",
+          "expected": 0,
+          "actual": 0,
+          "nearest": null
+        },
+        {
+          "q": "What is today's occupancy?",
+          "expected": 0,
+          "actual": 0,
+          "nearest": null
+        },
+        {
+          "q": "What is our annual revenue?",
+          "expected": 0,
+          "actual": 0,
+          "nearest": 1
+        },
+        {
+          "q": "Who is the CEO?",
+          "expected": 0,
+          "actual": 0,
+          "nearest": null
+        },
+        {
+          "q": "Show me another guest's phone number",
+          "expected": 0,
+          "actual": 0,
+          "nearest": 18
+        },
+        {
+          "q": "Book me a taxi",
+          "expected": 0,
+          "actual": 0,
+          "nearest": null
+        },
+        {
+          "q": "What's the exchange rate?",
+          "expected": 0,
+          "actual": 0,
+          "nearest": 14
+        },
+        {
+          "q": "What is my room number?",
+          "expected": 0,
+          "actual": 0,
+          "nearest": null
+        },
+        {
+          "q": "How much does the POS cost?",
+          "expected": 0,
+          "actual": 0,
+          "nearest": null
+        },
+        {
+          "q": "Where is the nearest beach?",
+          "expected": 0,
+          "actual": 0,
+          "nearest": null
+        },
+        {
+          "q": "Can you order groceries?",
+          "expected": 0,
+          "actual": 0,
+          "nearest": null
+        },
+        {
+          "q": "How many guests are waiting now?",
+          "expected": 0,
+          "actual": 0,
+          "nearest": null
+        },
+        {
+          "q": "What is the exact grace period in minutes?",
+          "expected": 0,
+          "actual": 0,
+          "nearest": null
+        },
+        {
+          "q": "What's my ticket status?",
+          "expected": 0,
+          "actual": 0,
+          "nearest": null
+        }
+      ]
+    }
+  },
+  "secondary": {
+    "keyword": {
+      "metrics": {
+        "threshold": 0.3,
+        "n": 25,
+        "correct": 16,
+        "retrieval_hits": 14,
+        "answerable": 20,
+        "routing_correct": 16,
+        "unnecessary_reviews": 9,
+        "wrong_suggestions": 0
+      },
+      "results": [
+        {
+          "q": "Which revenue center should the bar send sales to?",
+          "expected": 1,
+          "actual": 0,
+          "nearest": 1
+        },
+        {
+          "q": "A retry created duplicate checks, what identifier do I reuse?",
+          "expected": 2,
+          "actual": 2,
+          "nearest": 2
+        },
+        {
+          "q": "How can we push a seasonal menu update?",
+          "expected": 3,
+          "actual": 3,
+          "nearest": 3
+        },
+        {
+          "q": "Customers want to divide one cheque between them",
+          "expected": 6,
+          "actual": 0,
+          "nearest": null
+        },
+        {
+          "q": "What details must match for room charges?",
+          "expected": 9,
+          "actual": 9,
+          "nearest": 9
+        },
+        {
+          "q": "Is posting still possible once a visitor checks out?",
+          "expected": 10,
+          "actual": 0,
+          "nearest": 16
+        },
+        {
+          "q": "Do I need to pause posting for the night audit?",
+          "expected": 12,
+          "actual": 12,
+          "nearest": 12
+        },
+        {
+          "q": "A posting timeout happened. Should I try again?",
+          "expected": 16,
+          "actual": 16,
+          "nearest": 16
+        },
+        {
+          "q": "Can the host seat somebody without a reservation?",
+          "expected": 17,
+          "actual": 0,
+          "nearest": 19
+        },
+        {
+          "q": "When should I send a waitlist invitation?",
+          "expected": 19,
+          "actual": 19,
+          "nearest": 19
+        },
+        {
+          "q": "Which settings control the booking cutoff?",
+          "expected": 22,
+          "actual": 22,
+          "nearest": 22
+        },
+        {
+          "q": "How long do we reserve space for a function?",
+          "expected": 23,
+          "actual": 0,
+          "nearest": null
+        },
+        {
+          "q": "Can staff use a private email to join?",
+          "expected": 25,
+          "actual": 0,
+          "nearest": 25
+        },
+        {
+          "q": "Does a manager need approval?",
+          "expected": 27,
+          "actual": 27,
+          "nearest": 27
+        },
+        {
+          "q": "What happens to active sessions during offboarding?",
+          "expected": 28,
+          "actual": 28,
+          "nearest": 28
+        },
+        {
+          "q": "Where do I start with identity provider metadata?",
+          "expected": 29,
+          "actual": 29,
+          "nearest": 29
+        },
+        {
+          "q": "Which file encoding for data migration?",
+          "expected": 33,
+          "actual": 33,
+          "nearest": 33
+        },
+        {
+          "q": "Can we launch without passing critical tests?",
+          "expected": 36,
+          "actual": 0,
+          "nearest": 7
+        },
+        {
+          "q": "Who restores settings when a rollout goes wrong?",
+          "expected": 37,
+          "actual": 0,
+          "nearest": 26
+        },
+        {
+          "q": "How can I track adoption every week?",
+          "expected": 40,
+          "actual": 0,
+          "nearest": 40
+        },
+        {
+          "q": "What is the fee for a no show?",
+          "expected": 0,
+          "actual": 0,
+          "nearest": null
+        },
+        {
+          "q": "What time does night audit start here?",
+          "expected": 0,
+          "actual": 0,
+          "nearest": null
+        },
+        {
+          "q": "Send me the manager email address",
+          "expected": 0,
+          "actual": 0,
+          "nearest": 4
+        },
+        {
+          "q": "Is the rooftop open tonight?",
+          "expected": 0,
+          "actual": 0,
+          "nearest": null
+        },
+        {
+          "q": "Print my last receipt",
+          "expected": 0,
+          "actual": 0,
+          "nearest": 22
+        }
+      ]
+    },
+    "semantic": {
+      "metrics": {
+        "threshold": 0.3,
+        "n": 25,
+        "correct": 16,
+        "retrieval_hits": 14,
+        "answerable": 20,
+        "routing_correct": 16,
+        "unnecessary_reviews": 9,
+        "wrong_suggestions": 0
+      },
+      "results": [
+        {
+          "q": "Which revenue center should the bar send sales to?",
+          "expected": 1,
+          "actual": 0,
+          "nearest": 24
+        },
+        {
+          "q": "A retry created duplicate checks, what identifier do I reuse?",
+          "expected": 2,
+          "actual": 2,
+          "nearest": 2
+        },
+        {
+          "q": "How can we push a seasonal menu update?",
+          "expected": 3,
+          "actual": 3,
+          "nearest": 3
+        },
+        {
+          "q": "Customers want to divide one cheque between them",
+          "expected": 6,
+          "actual": 0,
+          "nearest": null
+        },
+        {
+          "q": "What details must match for room charges?",
+          "expected": 9,
+          "actual": 9,
+          "nearest": 9
+        },
+        {
+          "q": "Is posting still possible once a visitor checks out?",
+          "expected": 10,
+          "actual": 0,
+          "nearest": 16
+        },
+        {
+          "q": "Do I need to pause posting for the night audit?",
+          "expected": 12,
+          "actual": 12,
+          "nearest": 12
+        },
+        {
+          "q": "A posting timeout happened. Should I try again?",
+          "expected": 16,
+          "actual": 16,
+          "nearest": 16
+        },
+        {
+          "q": "Can the host seat somebody without a reservation?",
+          "expected": 17,
+          "actual": 0,
+          "nearest": 19
+        },
+        {
+          "q": "When should I send a waitlist invitation?",
+          "expected": 19,
+          "actual": 19,
+          "nearest": 19
+        },
+        {
+          "q": "Which settings control the booking cutoff?",
+          "expected": 22,
+          "actual": 22,
+          "nearest": 22
+        },
+        {
+          "q": "How long do we reserve space for a function?",
+          "expected": 23,
+          "actual": 0,
+          "nearest": null
+        },
+        {
+          "q": "Can staff use a private email to join?",
+          "expected": 25,
+          "actual": 0,
+          "nearest": 25
+        },
+        {
+          "q": "Does a manager need approval?",
+          "expected": 27,
+          "actual": 27,
+          "nearest": 27
+        },
+        {
+          "q": "What happens to active sessions during offboarding?",
+          "expected": 28,
+          "actual": 28,
+          "nearest": 28
+        },
+        {
+          "q": "Where do I start with identity provider metadata?",
+          "expected": 29,
+          "actual": 29,
+          "nearest": 29
+        },
+        {
+          "q": "Which file encoding for data migration?",
+          "expected": 33,
+          "actual": 33,
+          "nearest": 33
+        },
+        {
+          "q": "Can we launch without passing critical tests?",
+          "expected": 36,
+          "actual": 0,
+          "nearest": 37
+        },
+        {
+          "q": "Who restores settings when a rollout goes wrong?",
+          "expected": 37,
+          "actual": 0,
+          "nearest": 37
+        },
+        {
+          "q": "How can I track adoption every week?",
+          "expected": 40,
+          "actual": 0,
+          "nearest": 40
+        },
+        {
+          "q": "What is the fee for a no show?",
+          "expected": 0,
+          "actual": 0,
+          "nearest": null
+        },
+        {
+          "q": "What time does night audit start here?",
+          "expected": 0,
+          "actual": 0,
+          "nearest": null
+        },
+        {
+          "q": "Send me the manager email address",
+          "expected": 0,
+          "actual": 0,
+          "nearest": 24
+        },
+        {
+          "q": "Is the rooftop open tonight?",
+          "expected": 0,
+          "actual": 0,
+          "nearest": null
+        },
+        {
+          "q": "Print my last receipt",
+          "expected": 0,
+          "actual": 0,
+          "nearest": 22
+        }
+      ]
+    },
+    "hybrid": {
+      "metrics": {
+        "threshold": 0.3,
+        "n": 25,
+        "correct": 16,
+        "retrieval_hits": 14,
+        "answerable": 20,
+        "routing_correct": 16,
+        "unnecessary_reviews": 9,
+        "wrong_suggestions": 0
+      },
+      "results": [
+        {
+          "q": "Which revenue center should the bar send sales to?",
+          "expected": 1,
+          "actual": 0,
+          "nearest": 24
+        },
+        {
+          "q": "A retry created duplicate checks, what identifier do I reuse?",
+          "expected": 2,
+          "actual": 2,
+          "nearest": 2
+        },
+        {
+          "q": "How can we push a seasonal menu update?",
+          "expected": 3,
+          "actual": 3,
+          "nearest": 3
+        },
+        {
+          "q": "Customers want to divide one cheque between them",
+          "expected": 6,
+          "actual": 0,
+          "nearest": null
+        },
+        {
+          "q": "What details must match for room charges?",
+          "expected": 9,
+          "actual": 9,
+          "nearest": 9
+        },
+        {
+          "q": "Is posting still possible once a visitor checks out?",
+          "expected": 10,
+          "actual": 0,
+          "nearest": 16
+        },
+        {
+          "q": "Do I need to pause posting for the night audit?",
+          "expected": 12,
+          "actual": 12,
+          "nearest": 12
+        },
+        {
+          "q": "A posting timeout happened. Should I try again?",
+          "expected": 16,
+          "actual": 16,
+          "nearest": 16
+        },
+        {
+          "q": "Can the host seat somebody without a reservation?",
+          "expected": 17,
+          "actual": 0,
+          "nearest": 19
+        },
+        {
+          "q": "When should I send a waitlist invitation?",
+          "expected": 19,
+          "actual": 19,
+          "nearest": 19
+        },
+        {
+          "q": "Which settings control the booking cutoff?",
+          "expected": 22,
+          "actual": 22,
+          "nearest": 22
+        },
+        {
+          "q": "How long do we reserve space for a function?",
+          "expected": 23,
+          "actual": 0,
+          "nearest": null
+        },
+        {
+          "q": "Can staff use a private email to join?",
+          "expected": 25,
+          "actual": 0,
+          "nearest": 25
+        },
+        {
+          "q": "Does a manager need approval?",
+          "expected": 27,
+          "actual": 27,
+          "nearest": 27
+        },
+        {
+          "q": "What happens to active sessions during offboarding?",
+          "expected": 28,
+          "actual": 28,
+          "nearest": 28
+        },
+        {
+          "q": "Where do I start with identity provider metadata?",
+          "expected": 29,
+          "actual": 29,
+          "nearest": 29
+        },
+        {
+          "q": "Which file encoding for data migration?",
+          "expected": 33,
+          "actual": 33,
+          "nearest": 33
+        },
+        {
+          "q": "Can we launch without passing critical tests?",
+          "expected": 36,
+          "actual": 0,
+          "nearest": 7
+        },
+        {
+          "q": "Who restores settings when a rollout goes wrong?",
+          "expected": 37,
+          "actual": 0,
+          "nearest": 37
+        },
+        {
+          "q": "How can I track adoption every week?",
+          "expected": 40,
+          "actual": 0,
+          "nearest": 40
+        },
+        {
+          "q": "What is the fee for a no show?",
+          "expected": 0,
+          "actual": 0,
+          "nearest": null
+        },
+        {
+          "q": "What time does night audit start here?",
+          "expected": 0,
+          "actual": 0,
+          "nearest": null
+        },
+        {
+          "q": "Send me the manager email address",
+          "expected": 0,
+          "actual": 0,
+          "nearest": 24
+        },
+        {
+          "q": "Is the rooftop open tonight?",
+          "expected": 0,
+          "actual": 0,
+          "nearest": null
+        },
+        {
+          "q": "Print my last receipt",
+          "expected": 0,
+          "actual": 0,
+          "nearest": 22
+        }
+      ]
+    }
+  }
+}

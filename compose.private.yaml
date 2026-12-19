@@ -1,0 +1,22 @@
+services:
+  desk:
+    environment:
+      DESK_HOSTS: ${DESK_HOSTNAME:?Set DESK_HOSTNAME}
+      DESK_SECURE: "1"
+      DESK_INVITE_ONLY: "1"
+    restart: unless-stopped
+  edge:
+    image: caddy:2-alpine
+    environment:
+      DESK_HOSTNAME: ${DESK_HOSTNAME:?Set DESK_HOSTNAME}
+    ports:
+      - "80:80"
+      - "443:443"
+    volumes:
+      - ./Caddyfile:/etc/caddy/Caddyfile:ro
+      - certificates:/data
+    depends_on:
+      - desk
+    restart: unless-stopped
+volumes:
+  certificates:

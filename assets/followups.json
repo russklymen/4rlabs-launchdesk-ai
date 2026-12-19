@@ -1,0 +1,8 @@
+{
+ "renewal": "(when (does it|will it|is it|does that order) renew|when is (its |the |my )?renewal( date)?|what('s| is) (the |its )?renewal date|renewal date)",
+ "status": "(what('s| is) (its |the )?status|is it active|what about (its |the )?status)",
+ "plan": "(which plan( is it)?|what plan( is it)?|what('s| is) (its |the )?plan)",
+ "source": "(show (me )?(the |that |your )?source|where (is that documented|did (that|this) come from)|which (page|section)( is that)?|source)",
+ "repeat": "(repeat (that|it)|show (me )?(the )?(full |original )?(passage|procedure)|tell me more( about (it|that))?|what does (it|that) say)",
+ "uat": "(who (signs (it )?off|approves (it|that))|when (can we sign (it )?off|can (it|that) be approved)|what (must|needs to) pass( first)?|what (needs to|must) happen first)"
+}

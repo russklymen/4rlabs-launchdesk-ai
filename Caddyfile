@@ -1,0 +1,5 @@
+{$DESK_HOSTNAME} {
+    reverse_proxy desk:8022 {
+        flush_interval -1
+    }
+}

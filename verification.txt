@@ -1,0 +1,63 @@
+/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/site-packages/fastapi/testclient.py:1: StarletteDeprecationWarning: Using `httpx` with `starlette.testclient` is deprecated; install `httpx2` instead.
+  from starlette.testclient import TestClient as TestClient  # noqa
+test_answer (test_app.DeskTests.test_answer) ... ok
+test_bad_pdf (test_app.DeskTests.test_bad_pdf) ... ok
+test_feedback (test_app.DeskTests.test_feedback) ... ok
+test_gate (test_app.DeskTests.test_gate) ... ok
+test_handoff (test_app.DeskTests.test_handoff) ... ok
+test_home (test_app.DeskTests.test_home) ... ok
+test_lookup (test_app.DeskTests.test_lookup) ... ok
+test_manual (test_app.DeskTests.test_manual) ... ok
+test_model (test_app.DeskTests.test_model) ... ok
+test_origin (test_app.DeskTests.test_origin) ... ok
+test_pdf (test_app.DeskTests.test_pdf) ... ok
+test_claude (test_conversation.ConversationTests.test_claude) ... ok
+test_disconnect (test_conversation.ConversationTests.test_disconnect) ... ok
+test_document (test_conversation.ConversationTests.test_document) ... ok
+test_failure (test_conversation.ConversationTests.test_failure) ... ok
+test_openai (test_conversation.ConversationTests.test_openai) ... ok
+test_orders (test_conversation.ConversationTests.test_orders) ... ok
+test_pdf_removed (test_conversation.ConversationTests.test_pdf_removed) ... ok
+test_claude (test_providers.ProviderTests.test_claude) ... ok
+test_local (test_providers.ProviderTests.test_local) ... ok
+test_openai (test_providers.ProviderTests.test_openai) ... ok
+test_review (test_providers.ProviderTests.test_review) ... ok
+test_boundaries (test_spaces.Isolation.test_boundaries) ... ok
+test_revocation (test_spaces.Isolation.test_revocation) ... ok
+test_compare (test_vectors.VectorTests.test_compare) ... ok
+test_index (test_vectors.VectorTests.test_index) ... ok
+test_routes (test_vectors.VectorTests.test_routes) ... ok
+
+----------------------------------------------------------------------
+Ran 27 tests in 13.321s
+
+OK
+Live localhost stream and follow-up passed.
+{'threshold': 0.3, 'n': 100, 'correct': 90, 'retrieval_hits': 77, 'answerable': 80, 'routing_correct': 90, 'unnecessary_reviews': 10, 'wrong_suggestions': 0} {'threshold': 0.3, 'n': 25, 'correct': 16, 'retrieval_hits': 14, 'answerable': 20, 'routing_correct': 16, 'unnecessary_reviews': 9, 'wrong_suggestions': 0}
+development keyword {'threshold': 0.3, 'n': 100, 'correct': 90, 'retrieval_hits': 77, 'answerable': 80, 'routing_correct': 90, 'unnecessary_reviews': 10, 'wrong_suggestions': 0}
+development semantic {'threshold': 0.3, 'n': 100, 'correct': 90, 'retrieval_hits': 78, 'answerable': 80, 'routing_correct': 90, 'unnecessary_reviews': 10, 'wrong_suggestions': 0}
+development hybrid {'threshold': 0.3, 'n': 100, 'correct': 90, 'retrieval_hits': 78, 'answerable': 80, 'routing_correct': 90, 'unnecessary_reviews': 10, 'wrong_suggestions': 0}
+secondary keyword {'threshold': 0.3, 'n': 25, 'correct': 16, 'retrieval_hits': 14, 'answerable': 20, 'routing_correct': 16, 'unnecessary_reviews': 9, 'wrong_suggestions': 0}
+secondary semantic {'threshold': 0.3, 'n': 25, 'correct': 16, 'retrieval_hits': 14, 'answerable': 20, 'routing_correct': 16, 'unnecessary_reviews': 9, 'wrong_suggestions': 0}
+secondary hybrid {'threshold': 0.3, 'n': 25, 'correct': 16, 'retrieval_hits': 14, 'answerable': 20, 'routing_correct': 16, 'unnecessary_reviews': 9, 'wrong_suggestions': 0}
+[
+  [
+    'answer',
+    'Open Library, select Add PDF and choose an unlocked text PDF. Each file can contain up to 80 pages and must be 8 MB or smaller.'
+  ],
+  [
+    'review',
+    'I’ve queued this for a person to review. This request needs confirmation from staff.'
+  ],
+  [
+    'order',
+    'ORD-1001 · Pro plan. Status is active. Renewal date is 2027-01-15.'
+  ],
+  [
+    'answer',
+    'Obtain written UAT signoff from the operations lead after all critical tests pass.'
+  ]
+]
+375 offline rankings and decisions match Python. Comparison rendered without a ticket.
+Selector checks passed
+Offline playback, persistence, isolated chats and clear passed.

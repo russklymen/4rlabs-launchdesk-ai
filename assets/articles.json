@@ -1,0 +1,242 @@
+[
+  {
+    "id": 1,
+    "area": "POS",
+    "title": "Outlet mapping",
+    "answer": "Map each restaurant to its POS revenue centre. Match the outlet ID to the signed configuration sheet."
+  },
+  {
+    "id": 2,
+    "area": "POS",
+    "title": "Duplicate checks",
+    "answer": "Use the original transaction key when retrying a failed check. Inspect the event log before retrying to prevent duplicate checks."
+  },
+  {
+    "id": 3,
+    "area": "POS",
+    "title": "Menu sync",
+    "answer": "Publish menu changes in the POS first. Run a catalogue sync and compare the item count with the source."
+  },
+  {
+    "id": 4,
+    "area": "POS",
+    "title": "Closed checks",
+    "answer": "Closed checks are read only. Send the check number to the duty manager for correction in the POS."
+  },
+  {
+    "id": 5,
+    "area": "POS",
+    "title": "Offline queue",
+    "answer": "During a POS outage keep the offline queue intact. Reconcile queued transactions after connectivity returns."
+  },
+  {
+    "id": 6,
+    "area": "POS",
+    "title": "Split bills",
+    "answer": "For split bills compare the sum of all payments against the original check total before closing."
+  },
+  {
+    "id": 7,
+    "area": "POS",
+    "title": "Test transaction",
+    "answer": "Before launch run a test transaction for each outlet and confirm that the check arrives with its table number."
+  },
+  {
+    "id": 8,
+    "area": "POS",
+    "title": "Voids",
+    "answer": "Record a void reason and obtain supervisor approval before cancelling a POS item."
+  },
+  {
+    "id": 9,
+    "area": "PMS",
+    "title": "Room charges",
+    "answer": "For room charges verify the guest surname and room number against an active stay before posting."
+  },
+  {
+    "id": 10,
+    "area": "PMS",
+    "title": "Departure block",
+    "answer": "After checkout the departure block prevents new postings. Refer late charges to the front desk."
+  },
+  {
+    "id": 11,
+    "area": "PMS",
+    "title": "Room change",
+    "answer": "After a room change refresh the stay record and verify the new room before posting."
+  },
+  {
+    "id": 12,
+    "area": "PMS",
+    "title": "Night audit",
+    "answer": "Pause manual posting during night audit. Check the reconciliation report before resuming."
+  },
+  {
+    "id": 13,
+    "area": "PMS",
+    "title": "Group folio",
+    "answer": "Use the contracted master folio for group bookings only after the events team confirms the charge routing."
+  },
+  {
+    "id": 14,
+    "area": "PMS",
+    "title": "Currency mismatch",
+    "answer": "When the PMS currency differs from the outlet currency stop posting and request finance review."
+  },
+  {
+    "id": 15,
+    "area": "PMS",
+    "title": "Stay lookup",
+    "answer": "If stay lookup returns no results verify the property code and arrival date with reception."
+  },
+  {
+    "id": 16,
+    "area": "PMS",
+    "title": "Posting timeout",
+    "answer": "On a posting timeout search the PMS journal for the reference before resubmitting."
+  },
+  {
+    "id": 17,
+    "area": "Bookings",
+    "title": "Walk ins",
+    "answer": "Create a walk in from the floor plan and record party size before seating."
+  },
+  {
+    "id": 18,
+    "area": "Bookings",
+    "title": "No shows",
+    "answer": "Mark a no show after the venue grace period and a contact attempt. Log the attempt in the booking notes."
+  },
+  {
+    "id": 19,
+    "area": "Bookings",
+    "title": "Waitlist",
+    "answer": "Add the party to the waitlist with a quoted wait time. Confirm availability before sending an invitation."
+  },
+  {
+    "id": 20,
+    "area": "Bookings",
+    "title": "Table combinations",
+    "answer": "Link adjacent tables in the floor plan editor. Test the combined capacity in the booking preview."
+  },
+  {
+    "id": 21,
+    "area": "Bookings",
+    "title": "Holiday hours",
+    "answer": "Create a date override for holiday hours and preview online slots before publishing."
+  },
+  {
+    "id": 22,
+    "area": "Bookings",
+    "title": "Booking cutoff",
+    "answer": "Set the online booking cutoff in service settings. Confirm late slots disappear from the public widget."
+  },
+  {
+    "id": 23,
+    "area": "Bookings",
+    "title": "Private events",
+    "answer": "Block the room for the private event including setup and teardown time."
+  },
+  {
+    "id": 24,
+    "area": "Bookings",
+    "title": "Confirmation language",
+    "answer": "Choose the confirmation template matching the guest language and send a preview to the host."
+  },
+  {
+    "id": 25,
+    "area": "Access",
+    "title": "Staff invitation",
+    "answer": "Invite each staff member by work email and select only their assigned venue."
+  },
+  {
+    "id": 26,
+    "area": "Access",
+    "title": "Password reset",
+    "answer": "Use the password reset link on the sign in page. The link goes to the registered email."
+  },
+  {
+    "id": 27,
+    "area": "Access",
+    "title": "Manager role",
+    "answer": "A manager role requires approval from the property administrator. Record the ticket number."
+  },
+  {
+    "id": 28,
+    "area": "Access",
+    "title": "Departing staff",
+    "answer": "Disable departing staff accounts and revoke active sessions during offboarding."
+  },
+  {
+    "id": 29,
+    "area": "Access",
+    "title": "SSO setup",
+    "answer": "For SSO exchange identity provider metadata with the administrator and test a pilot account first."
+  },
+  {
+    "id": 30,
+    "area": "Access",
+    "title": "Audit history",
+    "answer": "Filter audit history by actor and date to see who changed a setting."
+  },
+  {
+    "id": 31,
+    "area": "Access",
+    "title": "Device sign out",
+    "answer": "Sign out of shared devices at shift end. Confirm the login screen returns."
+  },
+  {
+    "id": 32,
+    "area": "Access",
+    "title": "Venue visibility",
+    "answer": "If a venue is missing from the selector ask the administrator to check your assigned properties."
+  },
+  {
+    "id": 33,
+    "area": "Launch",
+    "title": "Data migration",
+    "answer": "For data migration export a UTF-8 CSV and compare source and destination row counts after import."
+  },
+  {
+    "id": 34,
+    "area": "Launch",
+    "title": "Duplicate profiles",
+    "answer": "Review matching email and phone fields before merging duplicate guest profiles. Keep a merge log."
+  },
+  {
+    "id": 35,
+    "area": "Launch",
+    "title": "Training roster",
+    "answer": "Schedule separate training for hosts and managers. Collect attendance on the training roster."
+  },
+  {
+    "id": 36,
+    "area": "Launch",
+    "title": "UAT signoff",
+    "answer": "Obtain written UAT signoff from the operations lead after all critical tests pass."
+  },
+  {
+    "id": 37,
+    "area": "Launch",
+    "title": "Rollback plan",
+    "answer": "The launch lead triggers rollback if critical flows fail. Restore the last approved configuration and notify all venues."
+  },
+  {
+    "id": 38,
+    "area": "Launch",
+    "title": "Timezone",
+    "answer": "Set the property timezone before importing reservations. Check a sample against local arrival time."
+  },
+  {
+    "id": 39,
+    "area": "Launch",
+    "title": "Support escalation",
+    "answer": "For support escalation include the venue ID, timestamp and steps to reproduce. Remove personal details."
+  },
+  {
+    "id": 40,
+    "area": "Launch",
+    "title": "Adoption review",
+    "answer": "At the adoption review compare weekly active users and digital booking share against the launch baseline."
+  }
+]

@@ -1,0 +1,220 @@
+{
+  "development": {
+    "threshold": 0.3,
+    "n": 100,
+    "correct": 90,
+    "retrieval_hits": 77,
+    "answerable": 80,
+    "routing_correct": 90,
+    "unnecessary_reviews": 10,
+    "wrong_suggestions": 0
+  },
+  "secondary": {
+    "threshold": 0.3,
+    "n": 25,
+    "correct": 16,
+    "retrieval_hits": 14,
+    "answerable": 20,
+    "routing_correct": 16,
+    "unnecessary_reviews": 9,
+    "wrong_suggestions": 0
+  },
+  "sweep": [
+    {
+      "threshold": 0.15,
+      "n": 100,
+      "correct": 96,
+      "retrieval_hits": 77,
+      "answerable": 80,
+      "routing_correct": 98,
+      "unnecessary_reviews": 2,
+      "wrong_suggestions": 2
+    },
+    {
+      "threshold": 0.25,
+      "n": 100,
+      "correct": 94,
+      "retrieval_hits": 77,
+      "answerable": 80,
+      "routing_correct": 95,
+      "unnecessary_reviews": 5,
+      "wrong_suggestions": 1
+    },
+    {
+      "threshold": 0.3,
+      "n": 100,
+      "correct": 90,
+      "retrieval_hits": 77,
+      "answerable": 80,
+      "routing_correct": 90,
+      "unnecessary_reviews": 10,
+      "wrong_suggestions": 0
+    },
+    {
+      "threshold": 0.34,
+      "n": 100,
+      "correct": 87,
+      "retrieval_hits": 77,
+      "answerable": 80,
+      "routing_correct": 87,
+      "unnecessary_reviews": 13,
+      "wrong_suggestions": 0
+    },
+    {
+      "threshold": 0.4,
+      "n": 100,
+      "correct": 79,
+      "retrieval_hits": 77,
+      "answerable": 80,
+      "routing_correct": 79,
+      "unnecessary_reviews": 21,
+      "wrong_suggestions": 0
+    },
+    {
+      "threshold": 0.45,
+      "n": 100,
+      "correct": 74,
+      "retrieval_hits": 77,
+      "answerable": 80,
+      "routing_correct": 74,
+      "unnecessary_reviews": 26,
+      "wrong_suggestions": 0
+    },
+    {
+      "threshold": 0.5,
+      "n": 100,
+      "correct": 69,
+      "retrieval_hits": 77,
+      "answerable": 80,
+      "routing_correct": 69,
+      "unnecessary_reviews": 31,
+      "wrong_suggestions": 0
+    },
+    {
+      "threshold": 0.6,
+      "n": 100,
+      "correct": 46,
+      "retrieval_hits": 77,
+      "answerable": 80,
+      "routing_correct": 46,
+      "unnecessary_reviews": 54,
+      "wrong_suggestions": 0
+    }
+  ],
+  "errors": [
+    {
+      "q": "Checks are going to the other restaurant",
+      "expected": 1,
+      "actual": 0,
+      "nearest": 32
+    },
+    {
+      "q": "The same bill appeared twice",
+      "expected": 2,
+      "actual": 0,
+      "nearest": 34
+    },
+    {
+      "q": "Yesterday's products still appear",
+      "expected": 3,
+      "actual": 0,
+      "nearest": 3
+    },
+    {
+      "q": "Internet went down mid service",
+      "expected": 5,
+      "actual": 0,
+      "nearest": 5
+    },
+    {
+      "q": "Two guests paid separately",
+      "expected": 6,
+      "actual": 0,
+      "nearest": 6
+    },
+    {
+      "q": "Guest already left the property",
+      "expected": 10,
+      "actual": 0,
+      "nearest": 10
+    },
+    {
+      "q": "Hotel uses dollars and restaurant uses dirhams",
+      "expected": 14,
+      "actual": 0,
+      "nearest": 14
+    },
+    {
+      "q": "Hotel system did not respond to the transfer",
+      "expected": 16,
+      "actual": 0,
+      "nearest": 9
+    },
+    {
+      "q": "Give my supervisor extra rights",
+      "expected": 27,
+      "actual": 0,
+      "nearest": 27
+    },
+    {
+      "q": "Bookings shifted by four hours",
+      "expected": 38,
+      "actual": 0,
+      "nearest": 38
+    },
+    {
+      "q": "Which revenue center should the bar send sales to?",
+      "expected": 1,
+      "actual": 0,
+      "nearest": 1
+    },
+    {
+      "q": "Customers want to divide one cheque between them",
+      "expected": 6,
+      "actual": 0,
+      "nearest": null
+    },
+    {
+      "q": "Is posting still possible once a visitor checks out?",
+      "expected": 10,
+      "actual": 0,
+      "nearest": 16
+    },
+    {
+      "q": "Can the host seat somebody without a reservation?",
+      "expected": 17,
+      "actual": 0,
+      "nearest": 19
+    },
+    {
+      "q": "How long do we reserve space for a function?",
+      "expected": 23,
+      "actual": 0,
+      "nearest": null
+    },
+    {
+      "q": "Can staff use a private email to join?",
+      "expected": 25,
+      "actual": 0,
+      "nearest": 25
+    },
+    {
+      "q": "Can we launch without passing critical tests?",
+      "expected": 36,
+      "actual": 0,
+      "nearest": 7
+    },
+    {
+      "q": "Who restores settings when a rollout goes wrong?",
+      "expected": 37,
+      "actual": 0,
+      "nearest": 26
+    },
+    {
+      "q": "How can I track adoption every week?",
+      "expected": 40,
+      "actual": 0,
+      "nearest": 40
+    }
+  ]
+}

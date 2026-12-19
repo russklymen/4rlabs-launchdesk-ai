@@ -1,0 +1,14 @@
+services:
+  desk:
+    build: .
+    ports:
+      - "127.0.0.1:8022:8022"
+    volumes:
+      - workspace:/app/storage
+    healthcheck:
+      test: ["CMD","python","-c","import urllib.request; urllib.request.urlopen('http://127.0.0.1:8022/')"]
+      interval: 15s
+      timeout: 5s
+      retries: 5
+volumes:
+  workspace:

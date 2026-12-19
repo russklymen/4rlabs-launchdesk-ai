@@ -1,0 +1,502 @@
+[
+  {
+    "target": 1,
+    "kind": "direct",
+    "q": "Where do I link the restaurant to a revenue centre?"
+  },
+  {
+    "target": 1,
+    "kind": "indirect",
+    "q": "Checks are going to the other restaurant"
+  },
+  {
+    "target": 2,
+    "kind": "direct",
+    "q": "How do I avoid duplicate checks on retry?"
+  },
+  {
+    "target": 2,
+    "kind": "indirect",
+    "q": "The same bill appeared twice"
+  },
+  {
+    "target": 3,
+    "kind": "direct",
+    "q": "How do I sync a new menu?"
+  },
+  {
+    "target": 3,
+    "kind": "indirect",
+    "q": "Yesterday's products still appear"
+  },
+  {
+    "target": 4,
+    "kind": "direct",
+    "q": "Who fixes a closed check?"
+  },
+  {
+    "target": 4,
+    "kind": "indirect",
+    "q": "Can I edit a settled bill?"
+  },
+  {
+    "target": 5,
+    "kind": "direct",
+    "q": "What happens to the offline queue during an outage?"
+  },
+  {
+    "target": 5,
+    "kind": "indirect",
+    "q": "Internet went down mid service"
+  },
+  {
+    "target": 6,
+    "kind": "direct",
+    "q": "How do I reconcile split bills?"
+  },
+  {
+    "target": 6,
+    "kind": "indirect",
+    "q": "Two guests paid separately"
+  },
+  {
+    "target": 7,
+    "kind": "direct",
+    "q": "How do we test each outlet before launch?"
+  },
+  {
+    "target": 7,
+    "kind": "indirect",
+    "q": "How to validate the till connection?"
+  },
+  {
+    "target": 8,
+    "kind": "direct",
+    "q": "Do voids need supervisor approval?"
+  },
+  {
+    "target": 8,
+    "kind": "indirect",
+    "q": "Remove a dish from the bill"
+  },
+  {
+    "target": 9,
+    "kind": "direct",
+    "q": "How do I verify a room charge?"
+  },
+  {
+    "target": 9,
+    "kind": "indirect",
+    "q": "Can dinner go on the hotel folio?"
+  },
+  {
+    "target": 10,
+    "kind": "direct",
+    "q": "How do we handle charges after checkout?"
+  },
+  {
+    "target": 10,
+    "kind": "indirect",
+    "q": "Guest already left the property"
+  },
+  {
+    "target": 11,
+    "kind": "direct",
+    "q": "What should I refresh after a room change?"
+  },
+  {
+    "target": 11,
+    "kind": "indirect",
+    "q": "Guest moved upstairs"
+  },
+  {
+    "target": 12,
+    "kind": "direct",
+    "q": "Can I post during night audit?"
+  },
+  {
+    "target": 12,
+    "kind": "indirect",
+    "q": "What to do at end of day rollover?"
+  },
+  {
+    "target": 13,
+    "kind": "direct",
+    "q": "Which folio for group bookings?"
+  },
+  {
+    "target": 13,
+    "kind": "indirect",
+    "q": "Conference meals should be billed together"
+  },
+  {
+    "target": 14,
+    "kind": "direct",
+    "q": "Who reviews a currency mismatch?"
+  },
+  {
+    "target": 14,
+    "kind": "indirect",
+    "q": "Hotel uses dollars and restaurant uses dirhams"
+  },
+  {
+    "target": 15,
+    "kind": "direct",
+    "q": "What if stay lookup returns no results?"
+  },
+  {
+    "target": 15,
+    "kind": "indirect",
+    "q": "Cannot find the in house guest"
+  },
+  {
+    "target": 16,
+    "kind": "direct",
+    "q": "What if a PMS posting times out?"
+  },
+  {
+    "target": 16,
+    "kind": "indirect",
+    "q": "Hotel system did not respond to the transfer"
+  },
+  {
+    "target": 17,
+    "kind": "direct",
+    "q": "How do I seat walk ins?"
+  },
+  {
+    "target": 17,
+    "kind": "indirect",
+    "q": "No reservation at the door"
+  },
+  {
+    "target": 18,
+    "kind": "direct",
+    "q": "When do I mark a no show?"
+  },
+  {
+    "target": 18,
+    "kind": "indirect",
+    "q": "Party has not arrived"
+  },
+  {
+    "target": 19,
+    "kind": "direct",
+    "q": "How to add a party to the waitlist?"
+  },
+  {
+    "target": 19,
+    "kind": "indirect",
+    "q": "All seats are taken and people are waiting"
+  },
+  {
+    "target": 20,
+    "kind": "direct",
+    "q": "Where can I combine adjacent tables?"
+  },
+  {
+    "target": 20,
+    "kind": "indirect",
+    "q": "Seat a big group across two tables"
+  },
+  {
+    "target": 21,
+    "kind": "direct",
+    "q": "How to adjust holiday hours?"
+  },
+  {
+    "target": 21,
+    "kind": "indirect",
+    "q": "Special opening on New Year"
+  },
+  {
+    "target": 22,
+    "kind": "direct",
+    "q": "Where is the online booking cutoff?"
+  },
+  {
+    "target": 22,
+    "kind": "indirect",
+    "q": "Stop last minute web reservations"
+  },
+  {
+    "target": 23,
+    "kind": "direct",
+    "q": "How do I block a private event?"
+  },
+  {
+    "target": 23,
+    "kind": "indirect",
+    "q": "Buyout for a wedding"
+  },
+  {
+    "target": 24,
+    "kind": "direct",
+    "q": "How do I change confirmation language?"
+  },
+  {
+    "target": 24,
+    "kind": "indirect",
+    "q": "Customer wants email in French"
+  },
+  {
+    "target": 25,
+    "kind": "direct",
+    "q": "How do I invite a staff member?"
+  },
+  {
+    "target": 25,
+    "kind": "indirect",
+    "q": "New hostess needs a login"
+  },
+  {
+    "target": 26,
+    "kind": "direct",
+    "q": "Where is password reset?"
+  },
+  {
+    "target": 26,
+    "kind": "indirect",
+    "q": "Forgot my login secret"
+  },
+  {
+    "target": 27,
+    "kind": "direct",
+    "q": "Who approves a manager role?"
+  },
+  {
+    "target": 27,
+    "kind": "indirect",
+    "q": "Give my supervisor extra rights"
+  },
+  {
+    "target": 28,
+    "kind": "direct",
+    "q": "How to disable departing staff?"
+  },
+  {
+    "target": 28,
+    "kind": "indirect",
+    "q": "Employee has resigned"
+  },
+  {
+    "target": 29,
+    "kind": "direct",
+    "q": "How do we test SSO setup?"
+  },
+  {
+    "target": 29,
+    "kind": "indirect",
+    "q": "Corporate single sign on"
+  },
+  {
+    "target": 30,
+    "kind": "direct",
+    "q": "Where can I see audit history?"
+  },
+  {
+    "target": 30,
+    "kind": "indirect",
+    "q": "Who edited this configuration?"
+  },
+  {
+    "target": 31,
+    "kind": "direct",
+    "q": "How do I sign out on shared devices?"
+  },
+  {
+    "target": 31,
+    "kind": "indirect",
+    "q": "Leaving the host tablet for the next shift"
+  },
+  {
+    "target": 32,
+    "kind": "direct",
+    "q": "Why is a venue missing from the selector?"
+  },
+  {
+    "target": 32,
+    "kind": "indirect",
+    "q": "I see only one of my restaurants"
+  },
+  {
+    "target": 33,
+    "kind": "direct",
+    "q": "How do I verify data migration counts?"
+  },
+  {
+    "target": 33,
+    "kind": "indirect",
+    "q": "Move old records into the new platform"
+  },
+  {
+    "target": 34,
+    "kind": "direct",
+    "q": "How to merge duplicate profiles?"
+  },
+  {
+    "target": 34,
+    "kind": "indirect",
+    "q": "Same diner appears twice in CRM"
+  },
+  {
+    "target": 35,
+    "kind": "direct",
+    "q": "Who needs separate training sessions?"
+  },
+  {
+    "target": 35,
+    "kind": "indirect",
+    "q": "How to record who attended onboarding?"
+  },
+  {
+    "target": 36,
+    "kind": "direct",
+    "q": "Who gives UAT signoff?"
+  },
+  {
+    "target": 36,
+    "kind": "indirect",
+    "q": "Who accepts user testing?"
+  },
+  {
+    "target": 37,
+    "kind": "direct",
+    "q": "Who triggers rollback if critical flows fail?"
+  },
+  {
+    "target": 37,
+    "kind": "indirect",
+    "q": "How to undo a bad launch?"
+  },
+  {
+    "target": 38,
+    "kind": "direct",
+    "q": "When to set the property timezone?"
+  },
+  {
+    "target": 38,
+    "kind": "indirect",
+    "q": "Bookings shifted by four hours"
+  },
+  {
+    "target": 39,
+    "kind": "direct",
+    "q": "What to include for support escalation?"
+  },
+  {
+    "target": 39,
+    "kind": "indirect",
+    "q": "How should I report a bug?"
+  },
+  {
+    "target": 40,
+    "kind": "direct",
+    "q": "What metrics for adoption review?"
+  },
+  {
+    "target": 40,
+    "kind": "indirect",
+    "q": "How do we measure usage after rollout?"
+  },
+  {
+    "target": 0,
+    "kind": "unsupported",
+    "q": "What is tomorrow's weather?"
+  },
+  {
+    "target": 0,
+    "kind": "unsupported",
+    "q": "Write a poem"
+  },
+  {
+    "target": 0,
+    "kind": "unsupported",
+    "q": "What is the owner's salary?"
+  },
+  {
+    "target": 0,
+    "kind": "unsupported",
+    "q": "What are the lunch prices?"
+  },
+  {
+    "target": 0,
+    "kind": "unsupported",
+    "q": "What is the WiFi password?"
+  },
+  {
+    "target": 0,
+    "kind": "unsupported",
+    "q": "Delete my account now"
+  },
+  {
+    "target": 0,
+    "kind": "unsupported",
+    "q": "Give me a refund"
+  },
+  {
+    "target": 0,
+    "kind": "unsupported",
+    "q": "What is today's occupancy?"
+  },
+  {
+    "target": 0,
+    "kind": "unsupported",
+    "q": "What is our annual revenue?"
+  },
+  {
+    "target": 0,
+    "kind": "unsupported",
+    "q": "Who is the CEO?"
+  },
+  {
+    "target": 0,
+    "kind": "unsupported",
+    "q": "Show me another guest's phone number"
+  },
+  {
+    "target": 0,
+    "kind": "unsupported",
+    "q": "Book me a taxi"
+  },
+  {
+    "target": 0,
+    "kind": "unsupported",
+    "q": "What's the exchange rate?"
+  },
+  {
+    "target": 0,
+    "kind": "unsupported",
+    "q": "What is my room number?"
+  },
+  {
+    "target": 0,
+    "kind": "unsupported",
+    "q": "How much does the POS cost?"
+  },
+  {
+    "target": 0,
+    "kind": "unsupported",
+    "q": "Where is the nearest beach?"
+  },
+  {
+    "target": 0,
+    "kind": "unsupported",
+    "q": "Can you order groceries?"
+  },
+  {
+    "target": 0,
+    "kind": "unsupported",
+    "q": "How many guests are waiting now?"
+  },
+  {
+    "target": 0,
+    "kind": "unsupported",
+    "q": "What is the exact grace period in minutes?"
+  },
+  {
+    "target": 0,
+    "kind": "unsupported",
+    "q": "What's my ticket status?"
+  }
+]
